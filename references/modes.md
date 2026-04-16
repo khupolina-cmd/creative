@@ -71,3 +71,16 @@ First check:
 3. Is it a hard contradiction or just unusual?
 
 Delete only empty noise.
+
+## Sampling Parameters
+
+When the runtime supports it, modes should also adjust LLM sampling parameters:
+
+| mode | temperature | top_p |
+|---|---|---|
+| `mode_1` | 0.3 | 0.85 |
+| `mode_2` | 0.7 | 0.9 |
+| `mode_3` | 1.0 | 0.95 |
+| `mode_4` | 1.3 | 1.0 |
+
+This makes the difference between modes physical, not just semantic. A narrow beam generates more predictable tokens; an extreme beam generates genuinely unexpected ones.

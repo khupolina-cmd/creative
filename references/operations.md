@@ -21,6 +21,7 @@ Use canonical runtime ids, not legacy stage-based organization.
 | `invert` | Инверсия | reverses baseline logic | preserve | yes | none | active |
 | `radicalize` | Радикализация | pushes one parameter or principle to an extreme | preserve | yes | none | active |
 | `reduce` | Упрощение / редукция | compresses the system to its core | reduce | no | none | active |
+| `random_stimulus` | Случайный стимул | injects genuinely unrelated material to force the chain off predicted paths | preserve | yes | none | active |
 
 ## Active Runtime: Goal-Aware Macro
 
@@ -48,7 +49,6 @@ These stay in the system, but they are not yet strict enough for reliable active
 | `context_shift` | Смена контекста | atomic | experimental |
 | `materialize` | Материализация / символизация | atomic | experimental |
 | `complicate` | Усложнение | atomic | experimental |
-| `random_stimulus` | Случайный стимул | atomic | experimental |
 | `resource_scan` | Разбор по ресурсам | macro | experimental |
 | `force_field` | Поле сил | macro | experimental |
 | `assemble_system` | Сборка из деталей в систему | macro | experimental |

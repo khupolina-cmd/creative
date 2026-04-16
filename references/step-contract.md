@@ -16,6 +16,7 @@ goal_binding: none
 constraints:
   - do not add hidden content scaffolds
 expected_output_type: single_direction
+auto_check: false
 show_after_step:
   - what changed
   - what stayed stable
@@ -37,6 +38,7 @@ failure_checks:
 - `expected_output_type`: expected result shape
 - `show_after_step`: what to display after execution
 - `failure_checks`: what would count as a bad execution
+- `auto_check`: if `true`, run a mini-diagnostic immediately after the step completes — check whether the transformation actually happened (not just cosmetic rephrasing), whether the output type matches expectations, and whether the mode actually affected the result on mode-eligible steps. If a problem is detected, surface a short warning before proceeding to the next step. Default is `false`.
 
 Step contract should always be interpreted inside a chain contract, not as a floating standalone unit.
 
