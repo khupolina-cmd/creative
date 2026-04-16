@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creative Chain Runtime"
+  short_description: "Executes, compiles, and diagnoses idea chains"
+  default_prompt: "Use $creative-chain-runtime to run, compile, or diagnose a creative operation chain."
